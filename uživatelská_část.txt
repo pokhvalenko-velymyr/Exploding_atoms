@@ -1,0 +1,43 @@
+Informace o hře:
+
+!EXPLODUJÍCÍ ATOMY!
+
+hru vytvořila společnost (Vývojářské studio Pavel Tichý, Jan Froněk, Raxoft) v roce 1991 v Československu.
+více na (https://cs.wikipedia.org/wiki/Exploding_Atoms
+         https://visiongame.cz/hra/exploding-atoms/)
+
+Hra pro dva hráče (červený a modrý). Červený je na tahu jako první. 
+Pravidla jsou následující:
+Hru tvoří hrací pole, na kterém jsou umístěny atomy. Hráč může přidávat elektrony buď svým nebo volným atomům. 
+Přidáním elektronu volnému atomu si ho hráč přivlastní. Pokud atom dosáhne nadkritického množství elektronů, 
+vybuchne a jeho elektrony se rozletí a přidají se k jiným atomům. Tímto způsobem se elektrony mohou přidat i 
+k atomům protihráče a tak si je může hráč přivlastnit. Pokud po výbuchu atomu jiný atom dosáhne nadkritického 
+počtu elektronů, také vybuchne. Takto mohou vznikat řetězové reakce. Vítězem hry je hráč, kterému se podaří 
+přivlastnit si všechny atomy.
+
+Velikost desky je 8 × 6, ale lze ji změnit v souboru settings.py.
+
+Pokyny pro spuštění:
+
+Pro spuštění hry je třeba nainstalovat python a modul pygame.
+V editoru pythonu, například (IDLE nebo VS Code), program exploding_atoms musí být spuštěný
+
+Pokyny k zobrazeným údajům :
+
+Nahoře jsou tři různé údaje:
+1. Vlevo je skóre červených a modrých hráčů. Modrá barva představuje body modrých a červená červených hráčů.
+2. Uprostřed je tlačítko reset, které vrátí hru do výchozího stavu.
+3. vpravo, údaje závisí na stavu hry:
+  3.1. pokud hra běží, zobrazí se údaje o tom, kdo je na řadě.
+  3.2. pokud hra skončí, údaje ukáží, kdo je vítězem.
+
+Deska, na které musí hráči hrát:
+Čtverce reagují na všechny akce myši. Pokud jsou zaregistrovány, čtverec se změní podle pravidel.
+
+Vstupní data:
+Program reaguje na akce myši:
+  Kliknutím na křížek program zavřete
+  Klikněte na tlačítka na desce
+
+Výstupní data:
+Všechny potřebné údaje lze vidět na obrazovce

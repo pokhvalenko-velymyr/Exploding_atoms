@@ -1,0 +1,48 @@
+Úloha:
+Explodující atomy
+   hráči střídavě pokládají své figurky do políček hracího plánu neobsahujících soupeřovy figurky.
+   Figurku nelze položit do políčka, kde už leží figurka soupeře.
+   Když je políčko NAPLNĚNO, tj. obsahuje tolik figurek, kolik má políčko sousedních políček
+   (2, 3 nebo 4), exploduje a rozdělí své figurky mezi sousední políčka.
+   Případné soupeřovy figurky, které tam již byly, přebarví na svou barvu,
+   jeho vlastní figurky zůstávají a zjišťuje se, zda opět není políčko naplněno.
+   Vyhraje hráč, který eliminuje soupeře.
+
+Program je napsán v jazyce python a používá modul pygame. (https://pypi.org/project/pygame/)
+Program je rozdělen do pěti částí. Každá z nich má své funkce:
+1.exploding_atoms.py
+  Hlavní část, kterou je třeba spustit, abyste mohli začít hru.
+  Jeho funkce:
+    Vytvoří pole se čtverci, které představuje hrací plochu. Kromě toho vykreslí na displej všechny herní prvky.
+    Také zaznamenává události myši od uživatele a volá potřebné funkce pro aktualizaci informací o hře.
+
+    Jeho metody registrují akce od uživatele a v případě potřeby mění data v modulu game_data, po čemž se aktualizují.
+    data ve speciálním objektu Group, který obsahuje hrací plochu.
+2.settings.py
+  obsahuje nastavení počtu čtverců v řádku a sloupci. Určuje také velikost obrazovky a barvu pozadí.
+3.game_data.py
+  Má všechny informace, které řídí desku a desku samotnou, reprezentované polem.
+  Obsahuje také údaje o tom, kdo je na tahu, zda hra běží a skóre hráčů.
+
+  Jeho funkce:
+    Aktualizuje desku podle změn provedených uživatelem.
+    Pole se mění podle pravidel hry.
+    Počítá skóre pro oba hráče, a pokud některému z nich nezbylo žádné čtverečky jeho barvy,
+    ukončí hru.
+4.info_drawer.py
+  Tento modul zobrazuje údaje o hře na obrazovce.
+  Skóre, informace o tom, kdo vyhrál nebo kdo je na tahu, se převádí na text a poté se renderuje.
+  pomocí objektu pygame.font.SysFont a poté se vytvoří obdélník, který umístí data na obrazovku.
+
+  Funkce draw_info() pak vykreslí všechny tyto údaje na obrazovku.
+5.button.py
+  Vytvoří obrázek s textem, který je zadán jako argument msg.
+  Tlačítko se umístí nahoru doprostřed. Protože ve hře existuje pouze jedno tlačítko.
+  V hlavním modulu se vytvoří tlačítko, které po kliknutí spustí funkci odpovídající zadanému msg.
+
+
+Údaje v souboru settings.py lze podle potřeby upravit pro lepší zážitek.
+Vstup se provádí pouze myší.
+Pokud však program nereaguje, je třeba v terminálu použít kombinaci kláves Ctrl + C.
+Program má obnovovací frekvenci 30 a ukončuje se pomocí sys.exit(), takže po kliknutí 
+na tlačítko zavřít se již nespouštějí žádné operace, které by běžet neměly.
