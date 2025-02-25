@@ -44,5 +44,5 @@ Program je rozdělen do pěti částí. Každá z nich má své funkce:
 Údaje v souboru settings.py lze podle potřeby upravit pro lepší zážitek.
 Vstup se provádí pouze myší.
 Pokud však program nereaguje, je třeba v terminálu použít kombinaci kláves Ctrl + C.
-Program má obnovovací frekvenci 30 a ukončuje se pomocí sys.exit(), takže po kliknutí 
+Program má obnovovací frekvenci 30 a ukončuje se pomocí os.exit(), takže po kliknutí 
 na tlačítko zavřít se již nespouštějí žádné operace, které by běžet neměly.

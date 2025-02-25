@@ -3,7 +3,7 @@
 # zimní semestr 2024/2025
 # Programování 	NPRG030
 
-import sys
+import os
 import pygame
 
 from settings import Settings
@@ -42,7 +42,7 @@ class exploding_atoms:
       for event in pygame.event.get():
         if event.type == pygame.QUIT:
           #checking if program should be ended
-          sys.exit()
+          os._exit(0)
         if event.type == pygame.MOUSEBUTTONDOWN:
           #checking mouse events (I prefer all mouse events to be recorded)
           #mouse position will be provided to check if game elements were clicked
