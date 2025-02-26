@@ -73,7 +73,7 @@ class GameData():
         if i2 >= 0 and j2 >= 0 and i2 < self.y and j2 < self.x:
           self.board_array[i2][j2][1] += 1
           self.board_array[i2][j2][0] = self.person_on_go
-          if self.board_array[i2][j2][1] >= self.max_amount_array[i2][j2]:
+          if self.board_array[i2][j2][1] >= self.max_amount_array[i2][j2] and [i2, j2] not in fronta:
             fronta.append([i2, j2])
 
     self._update_score()
